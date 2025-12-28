@@ -18,7 +18,8 @@ const checkPassword = (req, res, next) => {
   if (password === 'ILoveProgramming') {
     next() // allow request to continue
   } else {
-    res.sendFile(path.join(__dirname, 'public', '/index.html'))
+    // res.sendFile(path.join(__dirname, 'public', '/index.html'))
+    res.redirect('/')
   }
 }
 // Convert file URL → file path
